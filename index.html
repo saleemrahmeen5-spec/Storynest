@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StoryNest – Where Every Story Begins</title>
+  <meta name="description" content="StoryNest – Where Every Story Begins. A modern, illustrated children's storybook collection designed to inspire imagination, reading skills, and curiosity.">
+  <meta property="og:title" content="StoryNest – Where Every Story Begins">
+  <meta property="og:description" content="Discover a world full of illustrated children's storybooks, fairy tales, adventures, and bedtime stories.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google Fonts: Fraunces for warm storybook headings & Plus Jakarta Sans for readable body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- =====================================================================
+       STICKY NAVIGATION BAR
+       ===================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <!-- Brand Wordmark -->
+      <a href="#home" class="brand" aria-label="StoryNest Home">
+        <svg class="brand-icon" viewBox="0 0 28 28" width="26" height="26" fill="none" aria-hidden="true">
+          <path d="M14 6.5C11.5 4.8 7.5 4.5 3.5 5.4V21.5C7.5 20.6 11.5 20.9 14 22.6M14 6.5C16.5 4.8 20.5 4.5 24.5 5.4V21.5C20.5 20.6 16.5 20.9 14 22.6M14 6.5V22.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>StoryNest</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#stories" class="nav-link">Stories</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Primary Header CTA + Mobile Menu Button -->
+      <div class="header-actions">
+        <a href="#stories" class="btn btn-primary btn-sm nav-cta">Explore Stories</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile Navigation" hidden>
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#services" class="mobile-link">Services</a>
+      <a href="#stories" class="mobile-link">Stories</a>
+      <a href="#testimonials" class="mobile-link">Testimonials</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===================================================================
+         1. HOME / HERO SECTION
+         =================================================================== -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="section-kicker">StoryNest · Where Every Story Begins</p>
+          <h1 class="hero-title">Discover a World Full of Stories</h1>
+          <p class="hero-description">
+            Step into a cozy digital library filled with illustrated fairy tales, daring skyship journeys,
+            and gentle bedtime reads crafted to spark wonder and build lifelong reading confidence in young minds.
+          </p>
+          <div class="hero-actions">
+            <a href="#stories" class="btn btn-primary">Explore Stories</a>
+            <a href="#about" class="btn btn-secondary">Learn More</a>
+          </div>
+          <div class="hero-meta" aria-label="Library highlights">
+            <span>6 Original Illustrated Tales</span>
+            <span aria-hidden="true">·</span>
+            <span>Ages 3–10</span>
+            <span aria-hidden="true">·</span>
+            <span>Family &amp; Classroom Friendly</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-art-frame">
+            <img
+              src="/src/assets/images/hero_storybook_world_1796712414624.jpg"
+              alt="An open illustrated storybook with a friendly fox, glowing paper lanterns, and a lavender castle floating among pastel clouds"
+              class="hero-image"
+              referrerpolicy="no-referrer"
+              onerror="this.style.display='none'; this.parentElement.classList.add('show-fallback');"
+            >
+            <!-- Illustrated SVG Fallback (displays if external image file is absent) -->
+            <div class="art-fallback hero-fallback" aria-hidden="true">
+              <svg viewBox="0 0 400 300" width="100%" height="100%" fill="none">
+                <defs>
+                  <linearGradient id="skyGrad" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#D9E8FF"/>
+                    <stop offset="50%" stop-color="#EADCF8"/>
+                    <stop offset="100%" stop-color="#FDE4EC"/>
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="300" rx="20" fill="url(#skyGrad)"/>
+                <circle cx="315" cy="72" r="28" fill="#FFF2C2"/>
+                <path d="M80 235C110 210 160 210 200 225C240 210 290 210 320 235V260H80V235Z" fill="#FFFFFF"/>
+                <path d="M90 175C128 158 168 164 200 185C232 164 272 158 310 175V245C272 228 232 232 200 250C168 232 128 228 90 245V175Z" fill="#FFFDF9" stroke="#6D4AFF" stroke-width="3"/>
+                <line x1="200" y1="185" x2="200" y2="250" stroke="#A78BFA" stroke-width="2.5"/>
+                <circle cx="145" cy="112" r="14" fill="#F9A8D4" opacity="0.7"/>
+                <circle cx="245" cy="96" r="18" fill="#93C5FD" opacity="0.7"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         2. ABOUT PROJECT SECTION
+         =================================================================== -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-layout reveal">
+          <div class="about-intro">
+            <p class="section-kicker">About StoryNest</p>
+            <h2 class="section-title">Nurturing Curious Readers, One Chapter at a Time</h2>
+            <p class="section-lead">
+              StoryNest is a thoughtfully designed digital storytelling space created to make meaningful,
+              age-friendly books accessible to families, teachers, and young learners everywhere.
+            </p>
+            <p class="about-body">
+              Our purpose is simple: turn screen time into warm story time. Every narrative in our collection pairs
+              expressive artwork with clear, encouraging language that invites children to ask questions, predict outcomes,
+              and fall in love with reading from an early age.
+            </p>
+          </div>
+
+          <div class="about-pillars">
+            <article class="pillar-card">
+              <div class="pillar-number">01</div>
+              <h3>Boundless Imagination</h3>
+              <p>Vivid fantasy worlds and whimsical characters encourage children to picture new possibilities beyond the page.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-number">02</div>
+              <h3>Creative Thinking</h3>
+              <p>Open-ended dilemmas and curious heroes teach young minds to solve problems with empathy and original ideas.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-number">03</div>
+              <h3>Stronger Reading Skills</h3>
+              <p>Rhythmic phrasing, rich vocabulary, and bite-sized chapters build fluency, comprehension, and reading confidence.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-number">04</div>
+              <h3>Joyful Everyday Learning</h3>
+              <p>Gentle lessons about nature, kindness, and curiosity weave naturally into stories children genuinely ask to revisit.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. SERVICES SECTION
+         =================================================================== -->
+    <section id="services" class="services-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Our Story Collections</p>
+          <h2 class="section-title">Stories Tailored for Every Moment &amp; Milestone</h2>
+          <p class="section-subtitle">
+            Browse six thoughtfully curated storybook categories—select any collection below to jump straight to matching tales.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <button type="button" class="service-card theme-lavender reveal" data-filter-target="children">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <path d="M5 7.5C5 6.4 5.9 5.5 7 5.5H14C15.1 5.5 16 6.4 16 7.5V25.5C16 24.4 15.1 23.5 14 23.5H7C5.9 23.5 5 24.4 5 25.5V7.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M27 7.5C27 6.4 26.1 5.5 25 5.5H18C16.9 5.5 16 6.4 16 7.5V25.5C16 24.4 16.9 23.5 18 23.5H25C26.1 23.5 27 24.4 27 25.5V7.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Children's Storybooks</h3>
+            <p>Warm, illustrated everyday tales crafted to delight early readers and build a joyful daily reading habit.</p>
+            <span class="service-action">Browse collection &rarr;</span>
+          </button>
+
+          <button type="button" class="service-card theme-pink reveal" data-filter-target="fairy">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <path d="M16 4L18.8 11.2L26.5 11.8L20.6 16.8L22.5 24.3L16 20.1L9.5 24.3L11.4 16.8L5.5 11.8L13.2 11.2L16 4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Fairy Tales</h3>
+            <p>Enchanted kingdoms, talking woodland companions, and moonlit magic that awaken timeless wonder.</p>
+            <span class="service-action">Browse collection &rarr;</span>
+          </button>
+
+          <button type="button" class="service-card theme-blue reveal" data-filter-target="adventure">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <circle cx="16" cy="16" r="11" stroke="currentColor" stroke-width="2"/>
+                <polygon points="19.5,12.5 17.2,17.2 12.5,19.5 14.8,14.8" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Adventure Stories</h3>
+            <p>Daring skyship voyages, secret maps, and brave young explorers who discover strength in teamwork.</p>
+            <span class="service-action">Browse collection &rarr;</span>
+          </button>
+
+          <button type="button" class="service-card theme-cream reveal" data-filter-target="educational">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <path d="M16 26V14M16 14C16 9.5 19.5 6.5 24.5 6.5C24.5 11.5 21 14.5 16 14ZM16 17C16 12.5 12.5 9.5 7.5 9.5C7.5 14.5 11 17.5 16 17Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Educational Stories</h3>
+            <p>Playful introductions to botany, oceans, seasons, and science disguised inside unforgettable plots.</p>
+            <span class="service-action">Browse collection &rarr;</span>
+          </button>
+
+          <button type="button" class="service-card theme-plum reveal" data-filter-target="moral">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <path d="M16 26C16 26 6 19.5 6 12.2C6 8.9 8.6 6.5 11.8 6.5C13.7 6.5 15.2 7.4 16 8.8C16.8 7.4 18.3 6.5 20.2 6.5C23.4 6.5 26 8.9 26 12.2C26 19.5 16 26 16 26Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Moral Stories</h3>
+            <p>Heartwarming narratives celebrating honesty, patience, sharing, and caring for the world around us.</p>
+            <span class="service-action">Browse collection &rarr;</span>
+          </button>
+
+          <button type="button" class="service-card theme-periwinkle reveal" data-filter-target="bedtime">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <path d="M23.5 19.2A8.5 8.5 0 0 1 12.8 8.5A8.5 8.5 0 1 0 23.5 19.2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Bedtime Stories</h3>
+            <p>Softly paced, soothing tales bathed in starlight to help little dreamers wind down peacefully at night.</p>
+            <span class="service-action">Browse collection &rarr;</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. FEATURED STORIES SECTION
+         =================================================================== -->
+    <section id="stories" class="stories-section">
+      <div class="container">
+        <div class="stories-top reveal">
+          <div class="section-header-left">
+            <p class="section-kicker">Featured Shelf</p>
+            <h2 class="section-title">Open a Book &amp; Begin Reading</h2>
+          </div>
+
+          <!-- Interactive Category Filter Tabs -->
+          <div class="filter-bar" role="tablist" aria-label="Filter featured stories by category">
+            <button type="button" class="filter-btn active" data-category="all" role="tab" aria-selected="true">All Stories</button>
+            <button type="button" class="filter-btn" data-category="fairy" role="tab" aria-selected="false">Fairy Tales</button>
+            <button type="button" class="filter-btn" data-category="adventure" role="tab" aria-selected="false">Adventure</button>
+            <button type="button" class="filter-btn" data-category="educational" role="tab" aria-selected="false">Educational</button>
+            <button type="button" class="filter-btn" data-category="moral" role="tab" aria-selected="false">Moral</button>
+            <button type="button" class="filter-btn" data-category="bedtime" role="tab" aria-selected="false">Bedtime</button>
+            <button type="button" class="filter-btn" data-category="children" role="tab" aria-selected="false">Children's</button>
+          </div>
+        </div>
+
+        <div class="stories-grid" id="stories-grid">
+          <!-- Story 1 -->
+          <article class="story-card palette-lavender reveal" data-category="fairy">
+            <div class="cover-frame">
+              <img
+                src="/src/assets/images/story_cover_luna_1796712414235.jpg"
+                alt="Book cover showing a snowy owl in a lavender scarf flying toward a glowing crescent moon"
+                class="cover-image"
+                referrerpolicy="no-referrer"
+                onerror="this.style.display='none'; this.parentElement.classList.add('show-fallback');"
+              >
+              <div class="art-fallback cover-fallback fallback-lavender" aria-hidden="true">
+                <svg viewBox="0 0 180 240" width="100%" height="100%" fill="none">
+                  <circle cx="122" cy="64" r="24" fill="#FDE68A"/>
+                  <circle cx="132" cy="60" r="20" fill="#5C4D8C"/>
+                  <ellipse cx="82" cy="135" rx="28" ry="34" fill="#FFFFFF"/>
+                  <circle cx="82" cy="112" r="20" fill="#FFFFFF"/>
+                </svg>
+              </div>
+            </div>
+            <div class="story-body">
+              <p class="story-meta">Fairy Tales · Ages 4–7 · 5 min read</p>
+              <h3 class="story-title">Luna and the Lantern Moon</h3>
+              <p class="story-excerpt">
+                When the forest lanterns flicker out before winter solstice, a tiny snowy owl sets off into the violet sky to borrow light from the moon.
+              </p>
+              <button type="button" class="btn btn-card read-more-btn" data-story-id="luna">Read More</button>
+            </div>
+          </article>
+
+          <!-- Story 2 -->
+          <article class="story-card palette-pink reveal" data-category="adventure">
+            <div class="cover-frame">
+              <img
+                src="/src/assets/images/story_cover_skyship_1796712415347.jpg"
+                alt="Book cover showing two young explorers steering a wooden flying boat with pastel balloon sails"
+                class="cover-image"
+                referrerpolicy="no-referrer"
+                onerror="this.style.display='none'; this.parentElement.classList.add('show-fallback');"
+              >
+              <div class="art-fallback cover-fallback fallback-pink" aria-hidden="true">
+                <svg viewBox="0 0 180 240" width="100%" height="100%" fill="none">
+                  <circle cx="90" cy="78" r="36" fill="#F9A8D4"/>
+                  <path d="M55 150H125L112 182H68L55 150Z" fill="#926344"/>
+                  <circle cx="48" cy="195" r="22" fill="#FFFFFF" opacity="0.8"/>
+                  <circle cx="132" cy="188" r="26" fill="#FFFFFF" opacity="0.8"/>
+                </svg>
+              </div>
+            </div>
+            <div class="story-body">
+              <p class="story-meta">Adventure · Ages 6–9 · 7 min read</p>
+              <h3 class="story-title">The Skyship of Whispering Clouds</h3>
+              <p class="story-excerpt">
+                Siblings Leo and Mira patch together a wooden sky-boat with patchwork sails to chart the floating islands above Nimbus Valley.
+              </p>
+              <button type="button" class="btn btn-card read-more-btn" data-story-id="skyship">Read More</button>
+            </div>
+          </article>
+
+          <!-- Story 3 -->
+          <article class="story-card palette-cream reveal" data-category="educational">
+            <div class="cover-frame">
+              <img
+                src="/src/assets/images/story_cover_garden_1796712415126.jpg"
+                alt="Book cover showing a friendly hedgehog watering glowing lavender flowers inside a sunny glasshouse"
+                class="cover-image"
+                referrerpolicy="no-referrer"
+                onerror="this.style.display='none'; this.parentElement.classList.add('show-fallback');"
+              >
+              <div class="art-fallback cover-fallback fallback-cream" aria-hidden="true">
+                <svg viewBox="0 0 180 240" width="100%" height="100%" fill="none">
+                  <path d="M35 110L90 52L145 110V200H35V110Z" fill="#FFFDF7" stroke="#A78BFA" stroke-width="3"/>
+                  <circle cx="90" cy="150" r="24" fill="#B794F4"/>
+                  <circle cx="62" cy="168" r="14" fill="#FDE68A"/>
+                </svg>
+              </div>
+            </div>
+            <div class="story-body">
+              <p class="story-meta">Educational · Ages 5–8 · 6 min read</p>
+              <h3 class="story-title">Barnaby's Lavender Glasshouse</h3>
+              <p class="story-excerpt">
+                Join Barnaby the botanist hedgehog as he discovers how sunlight, raindrops, and pollinators help sleepy seeds wake up in spring.
+              </p>
+              <button type="button" class="btn btn-card read-more-btn" data-story-id="garden">Read More</button>
+            </div>
+          </article>
+
+          <!-- Story 4 -->
+          <article class="story-card palette-blue reveal" data-category="moral">
+            <div class="cover-frame">
+              <img
+                src="/src/assets/images/story_cover_compass_1796712415394.jpg"
+                alt="Book cover showing a young traveler holding a glowing brass compass overlooking a river valley"
+                class="cover-image"
+                referrerpolicy="no-referrer"
+                onerror="this.style.display='none'; this.parentElement.classList.add('show-fallback');"
+              >
+              <div class="art-fallback cover-fallback fallback-blue" aria-hidden="true">
+                <svg viewBox="0 0 180 240" width="100%" height="100%" fill="none">
+                  <circle cx="90" cy="110" r="34" fill="#FDE68A" stroke="#6D4AFF" stroke-width="3"/>
+                  <polygon points="90,82 98,110 90,138 82,110" fill="#6D4AFF"/>
+                </svg>
+              </div>
+            </div>
+            <div class="story-body">
+              <p class="story-meta">Moral Stories · Ages 7–10 · 8 min read</p>
+              <h3 class="story-title">Maya and the Starlight Compass</h3>
+              <p class="story-excerpt">
+                A golden compass that points toward kindness instead of treasure guides Maya across Rainbow Gorge to help a stranded mountain village.
+              </p>
+              <button type="button" class="btn btn-card read-more-btn" data-story-id="compass">Read More</button>
+            </div>
+          </article>
+
+          <!-- Story 5 -->
+          <article class="story-card palette-plum reveal" data-category="bedtime">
+            <div class="cover-frame">
+              <img
+                src="/src/assets/images/story_cover_lullaby_1796712415356.jpg"
+                alt="Book cover showing a sleepy bear cub tucked into a lavender quilt on a fluffy cloud under pastel stars"
+                class="cover-image"
+                referrerpolicy="no-referrer"
+                onerror="this.style.display='none'; this.parentElement.classList.add('show-fallback');"
+              >
+              <div class="art-fallback cover-fallback fallback-plum" aria-hidden="true">
+                <svg viewBox="0 0 180 240" width="100%" height="100%" fill="none">
+                  <ellipse cx="90" cy="164" rx="58" ry="26" fill="#FFFDF9"/>
+                  <circle cx="90" cy="134" r="22" fill="#C49A6C"/>
+                  <circle cx="52" cy="64" r="6" fill="#F9A8D4"/>
+                  <circle cx="132" cy="78" r="5" fill="#93C5FD"/>
+                </svg>
+              </div>
+            </div>
+            <div class="story-body">
+              <p class="story-meta">Bedtime · Ages 3–6 · 4 min read</p>
+              <h3 class="story-title">The Cloud Cub's Lullaby</h3>
+              <p class="story-excerpt">
+                As twilight paints the sky in lavender and rose, Pippin the bear cub listens to the gentle hum of fireflies and drifts into sweet dreams.
+              </p>
+              <button type="button" class="btn btn-card read-more-btn" data-story-id="lullaby">Read More</button>
+            </div>
+          </article>
+
+          <!-- Story 6 (Bespoke CSS + SVG Illustrated Cover) -->
+          <article class="story-card palette-periwinkle reveal" data-category="children">
+            <div class="cover-frame">
+              <div class="illustrated-svg-cover" role="img" aria-label="Illustrated cover featuring a gentle blue whale swimming beneath pastel stars and crescent waves">
+                <svg viewBox="0 0 240 320" width="100%" height="100%" fill="none">
+                  <defs>
+                    <linearGradient id="oceanSky" x1="0" y1="0" x2="240" y2="320" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#D7E6FF"/>
+                      <stop offset="52%" stop-color="#E9DDFB"/>
+                      <stop offset="100%" stop-color="#8AB4F8"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="240" height="320" fill="url(#oceanSky)"/>
+                  <circle cx="184" cy="62" r="22" fill="#FFF4CC"/>
+                  <circle cx="62" cy="54" r="4" fill="#FFFFFF"/>
+                  <circle cx="98" cy="82" r="3" fill="#FBCFE8"/>
+                  <circle cx="144" cy="48" r="3.5" fill="#FFFFFF"/>
+                  <path d="M0 220C40 202 80 236 120 218C160 200 200 232 240 214V320H0V220Z" fill="#6D9EEB" opacity="0.65"/>
+                  <path d="M46 184C46 146 88 126 134 134C168 140 186 164 186 184C186 196 174 202 160 202H74C56 202 46 194 46 184Z" fill="#5278D1"/>
+                  <path d="M180 180C198 168 212 162 216 148C208 170 204 182 214 196C198 190 188 186 180 180Z" fill="#5278D1"/>
+                  <path d="M74 190C96 188 124 188 148 196C124 203 96 203 74 190Z" fill="#DCE9FF"/>
+                  <circle cx="84" cy="168" r="4.5" fill="#FFFFFF"/>
+                  <circle cx="85" cy="168" r="2.2" fill="#241B3A"/>
+                  <path d="M0 248C48 232 92 262 140 244C188 228 216 254 240 242V320H0V248Z" fill="#5B88DA"/>
+                </svg>
+              </div>
+            </div>
+            <div class="story-body">
+              <p class="story-meta">Children's · Ages 5–9 · 6 min read</p>
+              <h3 class="story-title">The Whispering Whale of Azure Bay</h3>
+              <p class="story-excerpt">
+                Young Nora discovers a gentle singing whale near the lavender lighthouse and learns how even the smallest voice protects the sea.
+              </p>
+              <button type="button" class="btn btn-card read-more-btn" data-story-id="whale">Read More</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. TESTIMONIALS SECTION
+         =================================================================== -->
+    <section id="testimonials" class="testimonials-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Reader Voices</p>
+          <h2 class="section-title">Loved by Parents, Teachers &amp; Young Readers</h2>
+          <p class="section-subtitle">
+            See how families and classrooms use StoryNest to make daily reading calmer, brighter, and more engaging.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div class="rating-row" aria-label="Rated 5 out of 5 stars">
+              <div class="stars" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+              </div>
+              <span class="rating-text">5.0 out of 5</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              "My second-grade students used to rush through reading time. Since introducing Barnaby's Lavender Glasshouse,
+              they linger over every illustration and ask thoughtful questions about how plants grow."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="avatar avatar-lavender" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="48" height="48" fill="none">
+                  <circle cx="24" cy="24" r="24" fill="#EDE5FF"/>
+                  <circle cx="24" cy="19" r="8" fill="#D4A373"/>
+                  <path d="M16 19C16 13.5 19.5 10 24 10C28.5 10 32 13.5 32 19C30 15.5 27 14 24 14C21 14 18 15.5 16 19Z" fill="#4A3267"/>
+                  <path d="M11 40C11 33 16.5 29 24 29C31.5 29 37 33 37 40" fill="#6D4AFF"/>
+                </svg>
+              </div>
+              <div>
+                <p class="author-name">Sarah Jenkins</p>
+                <p class="author-role">Elementary Reading Specialist, Maplewood Primary</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="rating-row" aria-label="Rated 5 out of 5 stars">
+              <div class="stars" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+              </div>
+              <span class="rating-text">5.0 out of 5</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              "The Cloud Cub's Lullaby completely transformed our nightly routine. Within ten minutes, both of my kids
+              settle into bed calm and smiling—it feels like having a classic picture book on screen."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="avatar avatar-blue" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="48" height="48" fill="none">
+                  <circle cx="24" cy="24" r="24" fill="#DCEBFF"/>
+                  <circle cx="24" cy="19" r="8" fill="#C68B59"/>
+                  <path d="M16 18C16 13 20 10 24 10C28 10 32 13 32 18C30 15 27 14 24 14C21 14 18 15 16 18Z" fill="#2A2438"/>
+                  <path d="M11 40C11 33 16.5 29 24 29C31.5 29 37 33 37 40" fill="#467FD0"/>
+                </svg>
+              </div>
+              <div>
+                <p class="author-name">David Morales</p>
+                <p class="author-role">Parent of Two &amp; Youth Librarian, Seattle</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="rating-row" aria-label="Rated 5 out of 5 stars">
+              <div class="stars" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L10 1.5z"/></svg>
+              </div>
+              <span class="rating-text">5.0 out of 5</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              "StoryNest balances gentle color palettes with crisp, readable typography. Our early readers easily follow
+              Maya's moral journeys and love retelling the endings during circle time."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="avatar avatar-pink" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="48" height="48" fill="none">
+                  <circle cx="24" cy="24" r="24" fill="#FCE2EC"/>
+                  <circle cx="24" cy="19" r="8" fill="#B57B52"/>
+                  <path d="M14 21C14 13.5 18.5 9 24 9C29.5 9 34 13.5 34 21C32 16 28 14 24 14C20 14 16 16 14 21Z" fill="#2B1D36"/>
+                  <path d="M11 40C11 33 16.5 29 24 29C31.5 29 37 33 37 40" fill="#D95380"/>
+                </svg>
+              </div>
+              <div>
+                <p class="author-name">Amina Patel</p>
+                <p class="author-role">Early Childhood Educator, BrightHorizon Montessori</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. CONTACT SECTION
+         =================================================================== -->
+    <section id="contact" class="contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="section-kicker">Get in Touch</p>
+          <h2 class="section-title">Suggest a Story or Say Hello</h2>
+          <p class="contact-lead">
+            Have an idea for a new fairy tale, a classroom reading request, or feedback on our library?
+            Send us a message and our editorial team will write back soon.
+          </p>
+
+          <div class="contact-details">
+            <div class="detail-item">
+              <span class="detail-label">Editorial Email</span>
+              <a href="mailto:saleemrahmeen5@gmail.com" class="detail-value">saleemrahmeen5@gmail.com</a>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Reading Desk Hours</span>
+              <span class="detail-value">Monday – Friday · 9:00 AM – 5:00 PM</span>
+            </div>
+          </div>
+
+          <div class="social-block">
+            <span class="detail-label">Follow StoryNest</span>
+            <div class="social-links">
+              <a href="#contact" class="social-btn" aria-label="StoryNest on Instagram">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                </svg>
+              </a>
+              <a href="#contact" class="social-btn" aria-label="StoryNest on YouTube">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="5" width="20" height="14" rx="4"/>
+                  <polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/>
+                </svg>
+              </a>
+              <a href="#contact" class="social-btn" aria-label="StoryNest Reading Community">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                </svg>
+              </a>
+              <a href="mailto:saleemrahmeen5@gmail.com" class="social-btn" aria-label="Email StoryNest">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="M22 6L12 13L2 6"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="fullName" placeholder="e.g. Clara Bennett" required>
+            <span class="field-error" id="error-full-name" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="e.g. clara@example.com" required>
+            <span class="field-error" id="error-email" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="e.g. Classroom Story Request" required>
+            <span class="field-error" id="error-subject" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us what kind of stories your young readers love..." required></textarea>
+            <span class="field-error" id="error-message" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="contact-submit-btn">Send Message</button>
+
+          <div class="form-success" id="form-success" role="status" hidden>
+            <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="10" cy="10" r="8"/>
+              <path d="M6.5 10.5L9 13L13.5 7.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span id="form-success-text">Thank you! Your message has been sent to saleemrahmeen5@gmail.com.</span>
+          </div>
+
+          <div class="form-error-banner" id="form-error" role="alert" hidden>
+            <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="10" cy="10" r="8"/>
+              <path d="M10 6.5V10.5M10 13.5H10.01" stroke-linecap="round"/>
+            </svg>
+            <span id="form-error-text">
+              Could not send automatically right now.
+              <a id="mailto-fallback" href="mailto:saleemrahmeen5@gmail.com">Send via your email app instead</a>.
+            </span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       7. FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <svg class="brand-icon" viewBox="0 0 28 28" width="24" height="24" fill="none" aria-hidden="true">
+            <path d="M14 6.5C11.5 4.8 7.5 4.5 3.5 5.4V21.5C7.5 20.6 11.5 20.9 14 22.6M14 6.5C16.5 4.8 20.5 4.5 24.5 5.4V21.5C20.5 20.6 16.5 20.9 14 22.6M14 6.5V22.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>StoryNest</span>
+        </a>
+        <p class="footer-tagline">StoryNest – Where Every Story Begins.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#stories">Stories</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-social">
+        <a href="#contact" class="social-btn" aria-label="StoryNest on Instagram">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
+        <a href="#contact" class="social-btn" aria-label="StoryNest on YouTube">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="5" width="20" height="14" rx="4"/>
+            <polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
+        <a href="mailto:saleemrahmeen5@gmail.com" class="social-btn" aria-label="Email StoryNest">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="M22 6L12 13L2 6"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 StoryNest. All rights reserved. Built with care for young readers.</p>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       INTERACTIVE STORY READER MODAL (Opened via "Read More" Buttons)
+       ===================================================================== -->
+  <div class="story-modal" id="story-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close story reader">
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M5 5L15 15M15 5L5 15" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <p class="story-meta" id="modal-meta"></p>
+      <h2 class="modal-title" id="modal-title"></h2>
+      <div class="modal-story-text" id="modal-body"></div>
+
+      <div class="modal-takeaway">
+        <span class="takeaway-label">Story Takeaway:</span>
+        <span id="modal-moral"></span>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary btn-sm" id="modal-prev">Previous Story</button>
+        <button type="button" class="btn btn-primary btn-sm" id="modal-next">Next Story</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="./script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "StoryNest",
+  "description": "StoryNest – Where Every Story Begins: A modern, responsive static one-page storybook website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
